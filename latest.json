@@ -1,18 +1,18 @@
 {
   "alg": "Ed25519",
-  "head_hash": "367587bb6d536f22a16fa8cb500f14778ba41a4d5905f6e64e280f5e1039f566",
+  "head_hash": "a4e23f9406fe4c72fa720fde20ec0d81c76fd1099387934289ab3e0972043cae",
   "key_id": "4ffe70f5a9f554bb",
-  "prev_anchor_hash": "f58753cc1313b6a42574715c68ffa4f7b3447b3630955d712deeca05c7db4511",
+  "prev_anchor_hash": "1a5d03217bd843e72371770bbdaab364145f91f05fb93a6234da1c7e0155ec0d",
   "segment": [
     {
-      "hash": "367587bb6d536f22a16fa8cb500f14778ba41a4d5905f6e64e280f5e1039f566",
-      "seq": 87
+      "hash": "a4e23f9406fe4c72fa720fde20ec0d81c76fd1099387934289ab3e0972043cae",
+      "seq": 89
     }
   ],
   "segment_complete": true,
-  "seq": 87,
-  "signature": "bc610d6e4004caa88976f884d745ec8a4f8fcec8b4c8a22876123353ea60fdf525712d9b0808703c1a2fc66d1163aa23e8b873c0be87972d9ac19933af1b2401",
+  "seq": 89,
+  "signature": "8f1292c9cb7c5c1042e4c64b76fa0e0324a37497da6fc1ae38d9ab3e2ef7c3146c9e21cc6e8b544d61f54c73f646a0f4daa1a2f2fd55087918c60065e50a7c0e",
   "signer": "conduit-router",
-  "ts": "2026-12-25T18:17:34.512Z",
+  "ts": "2026-12-27T06:40:46.621Z",
   "v": 2
 }
